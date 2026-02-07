@@ -2,10 +2,10 @@
 create database reserva_vehiculo_bd;
 
 -- EJECUTAR DESPUES DE CORRER EL BACKEND
-use ciber_rent;
+use reserva_vehiculo_bd;
 insert into users(username, password, full_name)
 values
-    ('recep', '$2a$12$BwRECNxxP9aK.omjVW/lP.50jSPyjg5BROz9UaRHv4E2UFWQBgble', 'Jhonatan Huaman');
+    ('recep', '$2a$12$wHcdRXYDNixqNqKplwLeRuRKuEBi7/.nmqW1YOplmkWK.vM0iiuDi', 'Jhonatan Huaman');
 
 insert into roles(name)
 values
