@@ -28,7 +28,7 @@ El proyecto sigue una arquitectura en capas:
 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/jhonatanhuaman76/ReservaVehiculoJMeter.git
+git clone https://github.com/jhonatanhuaman76/ReservaVehiculo.git
 ```
 
 2. Configurar la base de datos MySQL y actualizar *application.yaml* con las credenciales correctas.
