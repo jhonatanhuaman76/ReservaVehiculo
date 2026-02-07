@@ -1,3 +1,22 @@
 spring:
   application:
-    name: ReservaVehiculo
+    name: reserva-vehiculo
+  datasource:
+    url: jdbc:mysql://localhost:3306/reserva_vehiculo_bd
+    username: root
+    password: mysql
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+server:
+  port: 9090
+
+security:
+  jwt:
+    secret-key: una_clave_super_secreta_y_segura_1234567890
+    expiration: 180000
+
